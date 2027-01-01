@@ -1,4 +1,4 @@
-# Dạ Sắc - Fireworks
+# Fireworks
 
 Game pháo hoa nghệ thuật bằng HTML5 Canvas.
 
