@@ -1,0 +1,41 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Dạ Sắc • Pháo hoa</title><link rel="stylesheet" href="style.css"><script defer src="game.js"></script></head><body><main id="stage">
+<canvas id="sky" aria-label="Chạm lên bầu trời để bắn pháo hoa"></canvas>
+
+<header>
+<b>✳ DẠ SẮC</b>
+<nav>
+<button id="auto" class="on">Ⅱ Trình diễn</button>
+<button id="mode">◎ Thử thách</button>
+</nav>
+<nav>
+<button id="audio" title="Âm thanh" aria-label="Âm thanh">
+<svg viewBox="0 0 24 24">
+<path d="M3 9h4l5-4v14l-5-4H3Z"></path>
+<path id="waves" d="m16 10 5 5m0-5-5 5"></path>
+</svg>
+</button>
+<button id="full" title="Toàn màn hình" aria-label="Toàn màn hình">
+<svg viewBox="0 0 24 24">
+<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"></path>
+</svg>
+</button>
+
+</nav>
+</header>
+
+<div class="glass" id="hud" hidden=""></div>
+
+<div id="dock">
+<div id="hint">Chạm để bắn · Giữ để bắn liên tục</div>
+<div class="glass" id="bar"></div>
+</div>
+
+<dialog id="end">
+<h2>Hết giờ!</h2>
+<p id="result"></p>
+<nav>
+<button id="free">Tự do</button>
+<button id="again" class="on">Chơi lại</button>
+</nav>
+</dialog>
+</main></body></html>
